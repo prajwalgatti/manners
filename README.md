@@ -1,6 +1,6 @@
 # More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions
 
-### [[Project Website :dart:]](https://prajwalgatti.github.io/manners/)&nbsp;&nbsp;&nbsp;[[Paper :page_with_curl:]]()&nbsp;&nbsp;&nbsp;[Code :octocat:]
+### [[Project Website :dart:]](https://prajwalgatti.github.io/manners/)&nbsp;&nbsp;&nbsp;[[Paper :page_with_curl:]](https://arxiv.org/abs/2612.05906)&nbsp;&nbsp;&nbsp;[Code :octocat:]
 
 An action can be performed in more than one way. We call each way a manner. Given a few real clips of a manner, our method generates the action performed that way in a new scene.
 
@@ -17,7 +17,7 @@ To be notified, click **Watch** at the top of this page.
   title   = {More Than One Way to Crack an Egg: Manner-Conditioned Egocentric
              Video Generation of Everyday Actions},
   author  = {Gatti, Prajwal and Jenni, Simon and Caba Heilbron, Fabian and Damen, Dima},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.05906},
   year    = {2026}
 }
 ```
